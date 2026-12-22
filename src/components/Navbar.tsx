@@ -9,7 +9,7 @@ import { useLoading } from "@/contexts/LoadingContext";
 const pages: { name: string; href: string }[] = [
   { name: "Service", href: "/#service" },
   { name: "Showcase", href: "/#showcase" },
-  { name: "About Us", href: "/#about" },
+  { name: "About Us", href: "/about" },
 ];
 
 const overlayVariants: Variants = {

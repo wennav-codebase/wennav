@@ -166,7 +166,7 @@ export default function Home() {
             <h1 className="font-bold text-4xl lg:text-6xl text-secondary text-center px-5 lg:px-0 font-heading leading-12 lg:leading-16">
               Transforming Ideas Into{" "}
               <span className="text-accent inline">
-                <br className="hidden " />
+                <br />
                 Scalable
               </span>{" "}
               Technology
