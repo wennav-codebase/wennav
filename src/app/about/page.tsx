@@ -88,7 +88,7 @@ const page = () => {
         <p className="relative z-10 text-secondary text-xs font-bold">
           THE PEOPLE BEHIND THE SOLUTIONS
         </p>
-        <h1 className="relative z-10 text-8xl text-secondary font-bold font-heading text-center whitespace-pre-line">
+        <h1 className="relative z-10 text-7xl text-secondary font-bold font-heading text-center whitespace-pre-line">
           About Wennav
         </h1>
         <p className="relative z-10 text-secondary text-base">

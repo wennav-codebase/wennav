@@ -43,7 +43,7 @@ function ServiceContent() {
         <p className="relative z-10 text-secondary text-xs font-bold">
           SERVICE WE PROVIDE
         </p>
-        <h1 className="relative z-10 text-8xl text-secondary font-bold uppercase font-heading text-center whitespace-pre-line">
+        <h1 className="relative z-10 text-7xl text-secondary font-bold uppercase font-heading text-center whitespace-pre-line">
           {service.hero?.heading || service.name}
         </h1>
         <p className="relative z-10 text-secondary text-base">
